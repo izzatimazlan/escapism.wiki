@@ -1,4 +1,4 @@
-Welcome to the escapism wiki!
+# Fantasy 
 
 Most people are focusing on how fantasy are doing more harm than good to one's mind and life. But here I want to focus on the good side of fantasizing. In my opinion, one's fantasies could actually help in achieving goals in life. Fantasizing our goals could help us to motivate ourselvess in achieving it in our future. Of course what we fantasize will not happen exactly in reality but we will/might reach to our desired destination. Fantasizing also could help one's mind as a therapy. It can rejuvenates one's mind to be positive and helps to make a decision. But, first of all, we need to learn what does fantasy means. 
 
