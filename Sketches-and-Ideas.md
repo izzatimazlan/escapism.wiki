@@ -13,3 +13,6 @@ IDEA 4
 
 IDEA 5
 ![](https://user-images.githubusercontent.com/34453111/35619968-980c87ce-06ba-11e8-8fde-b1483ea8858f.png)
+
+IDEA 6
+![](https://user-images.githubusercontent.com/34453111/35620103-037674f2-06bb-11e8-81d9-9cb084eafdd4.png)
